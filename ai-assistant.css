@@ -1,0 +1,44 @@
+.ai-panel {
+    max-width: 760px;
+}
+
+.muted {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.chat-window {
+    background: #fffaf3;
+    border-radius: 16px;
+    padding: 18px;
+    min-height: 220px;
+    display: grid;
+    gap: 12px;
+    margin: 16px 0;
+    border: 1px solid var(--panel-border);
+}
+
+.chat-message {
+    padding: 12px 14px;
+    border-radius: 14px;
+    max-width: 70%;
+}
+
+.chat-message.assistant {
+    background: #f3e6d4;
+}
+
+.chat-message.user {
+    background: #ffffff;
+    border: 1px solid var(--panel-border);
+    margin-left: auto;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+}

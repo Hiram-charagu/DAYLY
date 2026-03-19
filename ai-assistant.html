@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dayly AI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/ai-assistant.css">
+</head>
+<body class="app">
+    <div class="layout">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <span class="brand-mark">D</span>
+                <span class="brand-name">Dayly</span>
+            </div>
+            <nav>
+                <ul>
+                    <li class="nav-item nav-item-link">
+                        <a class="nav-link" href="index.html">Back to Home</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="content">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar" aria-expanded="true">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                    <div>
+                        <h1 class="page-title">AI Assistant Pro</h1>
+                        <p class="page-subtitle">Answers based only on your Dayly data.</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="pill-link logout-btn" id="logoutBtn" type="button">Log out</button>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <section class="screen active">
+                    <div class="panel ai-panel">
+                        <div class="panel-header">
+                            <h2>Safe AI Chat</h2>
+                            <span class="badge">Pro</span>
+                        </div>
+                        <p class="muted">This assistant uses only your saved bills, appointments, and actions. It does not use external knowledge.</p>
+                        <div class="chat-window" id="aiChat">
+                            <div class="chat-message assistant">
+                                Hi! Ask me about your upcoming bills or appointments, and I will respond using your Dayly data.
+                            </div>
+                        </div>
+                        <form class="chat-input" id="aiChatForm">
+                            <input type="text" id="aiChatText" placeholder="Ask about due bills or upcoming appointments" required>
+                            <button class="primary-btn" type="submit">Send</button>
+                        </form>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="footer">
+                <div>
+                    <strong>Dayly Pro</strong> keeps your data private and focused.
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="style.js"></script>
+</body>
+</html>

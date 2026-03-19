@@ -1,0 +1,46 @@
+<div class="hero">
+    <div class="hero-text">
+        <p class="eyebrow">Your day, organized</p>
+        <h2>Keep life moving with Dayly.</h2>
+        <p class="hero-subtitle">Track bills, appointments, and insights in one calm space built for your daily flow.</p>
+        <div class="hero-actions">
+            <button class="primary-btn" data-jump="bills">Add a Bill</button>
+            <button class="ghost-btn" data-jump="appointments">Add Appointment</button>
+        </div>
+    </div>
+    <div class="hero-card">
+        <div class="card-title">Today</div>
+        <ul class="card-list" id="todayList">
+            <li>Review upcoming tasks</li>
+            <li>Plan your next step</li>
+            <li>Check overdue items</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section-grid">
+    <div class="panel">
+        <div class="panel-header">
+            <h3>Upcoming Items</h3>
+            <span class="panel-meta" id="upcomingCount">0 items</span>
+        </div>
+        <ul class="list" id="upcomingList"></ul>
+    </div>
+    <div class="panel">
+        <div class="panel-header">
+            <h3>Overdue Alerts</h3>
+            <span class="panel-meta" id="overdueCount">0 alerts</span>
+        </div>
+        <ul class="list" id="overdueList"></ul>
+    </div>
+    <div class="panel">
+        <div class="panel-header">
+            <h3>Quick Actions</h3>
+        </div>
+        <div class="quick-actions">
+            <button class="primary-btn" data-jump="bills">New Bill</button>
+            <button class="primary-btn" data-jump="appointments">New Appointment</button>
+            <button class="ghost-btn" data-jump="insights">View Insights</button>
+        </div>
+    </div>
+</div>
