@@ -1,0 +1,46 @@
+<div class="section-header">
+    <div>
+        <h2>Bills</h2>
+        <p>Track your bills, mark them as paid, and stay ahead of due dates.</p>
+    </div>
+    <div class="badge" id="billSummary">0 unpaid</div>
+</div>
+<div class="panel form-panel">
+    <h3>Add a Bill</h3>
+    <form id="billForm" class="form-grid">
+        <label>
+            Bill name
+            <input type="text" id="billName" placeholder="Electricity" required>
+        </label>
+        <label>
+            Amount
+            <input type="number" id="billAmount" placeholder="120" min="0" step="0.01" required>
+        </label>
+        <label>
+            Due date
+            <input type="date" id="billDueDate" required>
+        </label>
+        <label>
+            Category
+            <select id="billCategory">
+                <option value="General">General</option>
+                <option value="Utilities">Utilities</option>
+                <option value="Rent/Mortgage">Rent/Mortgage</option>
+                <option value="Subscription">Subscription</option>
+                <option value="Insurance">Insurance</option>
+            </select>
+        </label>
+        <label class="checkbox-container">
+            <input type="checkbox" id="billRecurring">
+            Monthly Recurring
+        </label>
+        <button class="primary-btn" id="billSubmitBtn" type="submit">Save Bill</button>
+    </form>
+</div>
+<div class="panel">
+    <div class="panel-header">
+        <h3>Bill List</h3>
+        <span class="panel-meta">Mark paid, edit, or delete.</span>
+    </div>
+    <div id="billList" class="stack"></div>
+</div>

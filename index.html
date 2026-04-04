@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dayly</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="bills.css">
+    <link rel="stylesheet" href="appointments.css">
+    <link rel="stylesheet" href="insights.css">
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body class="app">
+    <div class="layout">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <span class="brand-mark">D</span>
+                <span class="brand-name">Dayly</span>
+            </div>
+            <nav>
+                <ul>
+                    <li class="nav-item active" data-screen="dashboard">Dashboard</li>
+                    <li class="nav-item" data-screen="bills">Bills</li>
+                    <li class="nav-item" data-screen="appointments">Appointments</li>
+                    <li class="nav-item" data-screen="insights">Insights</li>
+                    <li class="nav-item" data-screen="settings">Settings</li>
+                    <li class="nav-item nav-item-link">
+                        <a class="nav-link" href="ai-assistant.html">AI Assistant Pro</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="content">
+            <div data-partial="header.html"></div>
+
+            <main class="main-content">
+                <section id="dashboard" class="screen active" data-partial="dashboard.html"></section>
+                <section id="bills" class="screen" data-partial="bills.html"></section>
+                <section id="appointments" class="screen" data-partial="appointments.html"></section>
+                <section id="insights" class="screen" data-partial="insights.html"></section>
+                <section id="settings" class="screen" data-partial="settings.html"></section>
+            </main>
+
+            <div data-partial="footer.html"></div>
+        </div>
+    </div>
+    <script src="style.js"></script>
+</body>
+</html>

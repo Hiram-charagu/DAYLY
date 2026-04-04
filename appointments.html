@@ -1,0 +1,40 @@
+<div class="section-header">
+    <div>
+        <h2>Appointments</h2>
+        <p>Plan appointments, track importance, and close them when done.</p>
+    </div>
+    <div class="badge" id="appointmentSummary">0 scheduled</div>
+</div>
+<div class="panel form-panel">
+    <h3>Add an Appointment</h3>
+    <form id="appointmentForm" class="form-grid">
+        <label>
+            Title
+            <input type="text" id="appointmentTitle" placeholder="Dentist" required>
+        </label>
+        <label>
+            Date & time
+            <input type="datetime-local" id="appointmentDate" required>
+        </label>
+        <label>
+            Importance
+            <select id="appointmentImportance">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+            </select>
+        </label>
+        <label>
+            Location
+            <input type="text" id="appointmentLocation" placeholder="Main clinic or office">
+        </label>
+        <button class="primary-btn" id="appointmentSubmitBtn" type="submit">Save Appointment</button>
+    </form>
+</div>
+<div class="panel">
+    <div class="panel-header">
+        <h3>Appointment List</h3>
+        <span class="panel-meta">Mark completed, edit, or delete.</span>
+    </div>
+    <div id="appointmentList" class="stack"></div>
+</div>

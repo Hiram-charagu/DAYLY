@@ -1,0 +1,7 @@
+#appointments .form-panel {
+    border-left: 4px solid rgba(47, 143, 104, 0.2);
+}
+
+#appointments .stack {
+    margin-top: 8px;
+}
